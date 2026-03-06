@@ -38,9 +38,9 @@
             label1.AutoSize = true;
             label1.Location = new Point(291, 69);
             label1.Name = "label1";
-            label1.Size = new Size(247, 25);
+            label1.Size = new Size(223, 25);
             label1.TabIndex = 0;
-            label1.Text = "Нажмите на кнопку номер 1";
+            label1.Text = "Нажмите на кнопку слева";
             label1.Click += label1_Click;
             // 
             // button1
